@@ -1,6 +1,6 @@
   * [Home](./Home)
   * [Software](./Software)
-    * [Github](./Software_Github)
+    * [Git(Hub)](./Software_Git(Hub))
   * [Hardware](./Hardware)
   * [Mechanik](./Mechanik)
 
