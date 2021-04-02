@@ -1,0 +1,1 @@
+-- hardware resources goes here --
