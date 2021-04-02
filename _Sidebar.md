@@ -1,32 +1,32 @@
 Einfache Programmierung
---------------------------------------------
-_ Überblick über Operationen
-_ Fremden Code verstehen und Hacken
-_ Arbeiten "for Production":
-_ _ _ Einführung in Visual Studio Code als Editor
-_ _ _ Arduino programmieren mit PlatformIO
-_ _ _ Versioning mit GIT
+---
+* Überblick über Operationen
+* Fremden Code verstehen und Hacken
+* Arbeiten "for Production":
+  * Einführung in Visual Studio Code als Editor
+  * Arduino programmieren mit PlatformIO
+  * Versioning mit GIT
 
 
 Ein Überblick über Hardware
-----------------------------------------------
-_ Arduino als Testbed
-_ Sensoren als Input
-_ Physisches Feedback durch Licht und Geräte (z.B. Motoren)
-_ Verstehen von Datenblättern und unübersichtlichen Händerlisten
+---
+* Arduino als Testbed
+* Sensoren als Input
+* Physisches Feedback durch Licht und Geräte (z.B. Motoren)
+* Verstehen von Datenblättern und unübersichtlichen Händerlisten
 
 
 Vernetzen von Hardware
---------------------------------------------
-_ Serielle Verbindung zum Computer (z.B. Processing)
-_ I2C, SPI: Vernetzung von Microcontrollern unter sich
-_ Dratlose Verbindungen (z.B. WiFi)
-_ Das passende Protokoll für ein Projekt finden
+---
+* Serielle Verbindung zum Computer (z.B. Processing)
+* I2C, SPI: Vernetzung von Microcontrollern unter sich
+* Dratlose Verbindungen (z.B. WiFi)
+* Das passende Protokoll für ein Projekt finden
 
 
 Über Arduino hinaus:
------------------------------------------
-_ Alternative Microcontroller
-_ Alternative Sprachen und OS'
-_ Ungewöhnliche Sensoren und Displays
-_ Features von Microcontrollern auswerten und auswählen
+---
+* Alternative Microcontroller
+* Alternative Sprachen und OS'
+* Ungewöhnliche Sensoren und Displays
+* Features von Microcontrollern auswerten und auswählen
