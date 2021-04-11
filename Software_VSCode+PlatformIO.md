@@ -1,7 +1,3 @@
----
-spellcheck: off
----
-
 # VSCode
 
 ## Installieren

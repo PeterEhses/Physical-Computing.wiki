@@ -1,6 +1,3 @@
----
-spellcheck: off
----
 # git
 
 ## getting started
