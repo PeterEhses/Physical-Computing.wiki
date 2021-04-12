@@ -59,6 +59,3 @@ Das Schaltzeichen für eine Diode ist im endeffekt ein Pfeil, der in Durchlassri
 ## Ressourcen
 
 * [Switches (YouTube)](https://www.youtube.com/watch?v=bno0HeQfxrU&list=PLtaR0lZhSyANYB0Xxb9OSp47pHuQmj3Ol&index=5)
-
-test
----
