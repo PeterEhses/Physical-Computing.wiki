@@ -1,3 +1,77 @@
+# Getting Started Elektronik
+## 1 Stromkreis
+[Leifi](https://www.leifiphysik.de/elektrizitaetslehre/einfache-stromkreise/grundwissen/stromkreiselemente)
+
+### Aufgaben:
+* Das Lämpchen zum leuchten bringen
+
+### Fragen:
+* Wann liegt ein Kurzschluss vor?
+* Welche dinge Leiten?
+
+### Learnings: 
+* Batterie
+* Kabel
+* Schalter
+* Lämpchen
+* Kurzschluss
+* Geschlossener / Offener Stromkreis
+* Leiter / Nichtleiter (Isolator)
+
+## 2 Der Schaltplan
+
+[Leifi](https://www.leifiphysik.de/elektrizitaetslehre/einfache-stromkreise/grundwissen/vom-stromkreis-zum-schaltplan)
+
+### Aufgaben: 
+* Wie sieht die Schaltung aus 1 als Schaltplan aus?
+
+### Fragen:
+* Was bedeuten die Symbole?
+* Was ist wechsel / Gleichspannung?
+
+### Learnings
+* Schaltplan Lesen
+* Häufige Schaltsymbole
+* Wechsel/Gleichspannung Grundzüge
+
+## 3 Einfache Stromkreise
+[Leifi](https://www.leifiphysik.de/elektrizitaetslehre/einfache-stromkreise/grundwissen/einfache-stromkreise)
+
+### Aufgaben:
+* Wie kann die lampe von zwei schaltern gesteuert werden?
+* Wie können zwei Lampen gesteuert werden? Von einem Schalter aus?
+
+### Learnings
+* Schalter Kombinationen
+* Serie / Parallel
+
+### 4 Elektrische Größen
+[Leifi](https://www.leifiphysik.de/elektrizitaetslehre/elektrische-grundgroessen/grundwissen/elektrische-groessen)
+(Auch [Leifi](https://www.leifiphysik.de/elektrizitaetslehre/elektrische-grundgroessen)) 
+* I (V) Die Spannung (Potenzial)
+* U (A) Der Strom
+* R (Ω) Der Wiederstand
+
+### Gedankenmodelle: 
+Das Potenzial: Erhebung / Runterfallen / Abwärts fließen
+Strom: Wasserdurchfluss
+Wiederstand: Engstelle im Fluss
+
+### 5 Wiederstand und Verbraucher
+[Leifi](https://www.leifiphysik.de/elektrizitaetslehre/widerstand-spez-widerstand/grundwissen/widerstand)
+
+### Learnings
+* Wiederstand = Spannungsabfall / Stärke des Stroms; U = R*I
+* Wiederstand hemmt den Stromfluss
+* Wiederstand betreibt irgendetwas (z.b. Lämpchen, aber auch Wärme beim Resistor)
+
+## 6 Resistor Anwendung: Die LED
+
+### Learnings
+* Leds haben nur eine Durchflussrichtung
+* LEDs nehmen alles an Strom was es gibt und Verbrennen
+* Wiederstände helfen LEDs nicht zu verbrennen (indem sie den Strom limitieren
+
 # Was ist eigentlich
 
 ## Dioden
