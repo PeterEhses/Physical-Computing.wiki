@@ -1,6 +1,6 @@
 # Getting Started Elektronik
 ## 1 Stromkreis
-[Leifi](https://www.leifiphysik.de/elektrizitaetslehre/einfache-stromkreise/grundwissen/stromkreiselemente)
+[Leifi Versuchsaufbauten](https://www.leifiphysik.de/elektrizitaetslehre/einfache-stromkreise/grundwissen/stromkreiselemente)
 
 ### Aufgaben:
 * Das Lämpchen zum leuchten bringen
@@ -20,14 +20,14 @@
 
 ## 2 Der Schaltplan
 
-[Leifi](https://www.leifiphysik.de/elektrizitaetslehre/einfache-stromkreise/grundwissen/vom-stromkreis-zum-schaltplan)
+[Leifi Animation: Vom Foto zum Schaltplan](https://www.leifiphysik.de/elektrizitaetslehre/einfache-stromkreise/grundwissen/vom-stromkreis-zum-schaltplan)
 
 ### Aufgaben: 
 * Wie sieht die Schaltung aus 1 als Schaltplan aus?
 
 ### Fragen:
 * Was bedeuten die Symbole?
-* Was ist wechsel / Gleichspannung?
+* Was ist Wechsel- / Gleichspannung?
 
 ### Learnings
 * Schaltplan Lesen
@@ -35,7 +35,7 @@
 * Wechsel/Gleichspannung Grundzüge
 
 ## 3 Einfache Stromkreise
-[Leifi](https://www.leifiphysik.de/elektrizitaetslehre/einfache-stromkreise/grundwissen/einfache-stromkreise)
+[Leifi Beispiele Schalterkonfigurationen](https://www.leifiphysik.de/elektrizitaetslehre/einfache-stromkreise/grundwissen/einfache-stromkreise)
 
 ### Aufgaben:
 * Wie kann die lampe von zwei schaltern gesteuert werden?
@@ -46,8 +46,8 @@
 * Serie / Parallel
 
 ### 4 Elektrische Größen
-[Leifi](https://www.leifiphysik.de/elektrizitaetslehre/elektrische-grundgroessen/grundwissen/elektrische-groessen)
-(Auch [Leifi](https://www.leifiphysik.de/elektrizitaetslehre/elektrische-grundgroessen)) 
+[Leifi Animation Strom](https://www.leifiphysik.de/elektrizitaetslehre/elektrische-grundgroessen/grundwissen/elektrische-groessen)
+(Auch [Leifi Animation Wasser / Strom](https://www.leifiphysik.de/elektrizitaetslehre/elektrische-grundgroessen/grundwissen/elektrische-spannung-und-energie)) 
 * I (V) Die Spannung (Potenzial)
 * U (A) Der Strom
 * R (Ω) Der Wiederstand
@@ -55,15 +55,20 @@
 ### Gedankenmodelle: 
 Das Potenzial: Erhebung / Runterfallen / Abwärts fließen
 Strom: Wasserdurchfluss
-Wiederstand: Engstelle im Fluss
+Wiederstand: Hinderniss im Fluss
 
-### 5 Wiederstand und Verbraucher
+## 5 Wiederstand und Verbraucher
 [Leifi](https://www.leifiphysik.de/elektrizitaetslehre/widerstand-spez-widerstand/grundwissen/widerstand)
+
+### Aufgaben:
+* Mehrere Lämpchen hintereinender, nebeneinander anschließen. Was ist zu erkennen bzwgl Wiederstand / Verbrauch?
 
 ### Learnings
 * Wiederstand = Spannungsabfall / Stärke des Stroms; U = R*I
 * Wiederstand hemmt den Stromfluss
 * Wiederstand betreibt irgendetwas (z.b. Lämpchen, aber auch Wärme beim Resistor)
+
+
 
 ## 6 Resistor Anwendung: Die LED
 
@@ -71,6 +76,18 @@ Wiederstand: Engstelle im Fluss
 * Leds haben nur eine Durchflussrichtung
 * LEDs nehmen alles an Strom was es gibt und Verbrennen
 * Wiederstände helfen LEDs nicht zu verbrennen (indem sie den Strom limitieren
+
+## 7 Potentiometer
+
+### Beispiele
+* Dimmer
+* Mischpult
+* Joystick
+
+### Learnings
+* Funktion eines Potentiometers
+* Anwendung beim Arduino
+* Anwendung beim Motor / Lämpchen etc.
 
 # Was ist eigentlich
 
@@ -107,6 +124,7 @@ Das Schaltzeichen für eine Diode ist im endeffekt ein Pfeil, der in Durchlassri
 
 * [Praktische Einführung (YouTube)](https://www.youtube.com/watch?v=yvcITqw5iDY&list=PLtaR0lZhSyANYB0Xxb9OSp47pHuQmj3Ol&index=3)
 * [Sparkfun](https://learn.sparkfun.com/tutorials/light-emitting-diodes-leds/all)
+* [Lichtmischung Captain Disillusion (Youtube)](https://www.youtube.com/watch?v=FTKP0Y9MVus)
 
 ## Transistoren
 * Gibt es in Radios
@@ -129,6 +147,7 @@ Das Schaltzeichen für eine Diode ist im endeffekt ein Pfeil, der in Durchlassri
 
 ### DC Motor Ressourcen
 [Adafruit Getting Started Tutorial](https://learn.adafruit.com/adafruit-arduino-lesson-13-dc-motors)
+[Tim Hunkin Excerpt zur Funktion (Youtube)](https://youtu.be/CJlrbMHLBd4?t=944)
 
 ## Ressourcen
 
