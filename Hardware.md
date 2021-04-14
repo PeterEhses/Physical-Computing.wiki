@@ -75,9 +75,10 @@ Wiederstand: Hinderniss im Fluss
 ### Learnings
 * Leds haben nur eine Durchflussrichtung
 * LEDs nehmen alles an Strom was es gibt und Verbrennen
-* Wiederstände helfen LEDs nicht zu verbrennen (indem sie den Strom limitieren
+* Wiederstände helfen LEDs nicht zu verbrennen (indem sie den Strom limitieren 
 
 ## 7 Potentiometer
+[In depth](https://www.electronics-tutorials.ws/resistor/potentiometer.html)
 
 ### Beispiele
 * Dimmer
