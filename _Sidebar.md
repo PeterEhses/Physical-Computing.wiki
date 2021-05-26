@@ -1,9 +1,12 @@
   * [Home](./Home)
   * [Software](./Software)
+    * [Arduino](./Software_Arduino)
     * [Git(Hub)](./Software_Git(Hub))
     * [VSCode+PlatformIO](./Software_VSCode+PlatformIO)
   * [Hardware](./Hardware)
+    * [Arduino](./Hardware_Arduino)
     * [Kit](./Hardware_Kit)
+    * [Shops](./Hardware_Shops)
   * [Mechanik](./Mechanik)
   * Coole
     * [Projekte](./Coole_Projekte)
