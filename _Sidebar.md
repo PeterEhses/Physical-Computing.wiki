@@ -2,6 +2,7 @@
   * [Software](./Software)
     * [Arduino](./Software_Arduino)
     * [Git(Hub)](./Software_Git(Hub))
+    * [Kommunikation](./Software_Kommunikation)
     * [VSCode+PlatformIO](./Software_VSCode+PlatformIO)
   * [Hardware](./Hardware)
     * [Arduino](./Hardware_Arduino)
